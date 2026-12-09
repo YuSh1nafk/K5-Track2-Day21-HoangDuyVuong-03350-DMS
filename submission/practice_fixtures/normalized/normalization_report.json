@@ -1,0 +1,90 @@
+{
+  "clips": {
+    "fx01": {
+      "frames": 120,
+      "observed": 110,
+      "exports": [
+        "day21-g00-state-fx01.xml"
+      ],
+      "task_id": 7,
+      "segments": [
+        [
+          70,
+          0,
+          119
+        ]
+      ],
+      "driver_id": "drv-x",
+      "modality": "synthetic_rgb",
+      "scenario_tags": "fixture"
+    }
+  },
+  "image_tasks": [
+    {
+      "source": "day21-g00-landmark-images.xml",
+      "task_id": 8,
+      "job_id": null,
+      "segments": [
+        [
+          80,
+          0,
+          1
+        ]
+      ],
+      "images": 2
+    }
+  ],
+  "tool": "dms_lab 1.1.0",
+  "guideline_version": "dms-lab-v1.1",
+  "config": "config/lab.yaml",
+  "schema_sha256": {
+    "taxonomy": "8479d7c145e683ff9c68848854a6c9dd02a03fb5d264261198bdc99b91d89ae4",
+    "skeleton": "30bd53afe26e0d5a561c78eadfc644ae2260d55d114206274db8500d66629d52"
+  },
+  "manifest_dir": "fixtures\\public\\manifest",
+  "manifest_sha256": {
+    "clips.csv": "b38c6b0f573b365cda2f5bdf86223bce9f0d7e2ee2769e7deaa3ddd598d0b361",
+    "frame_map.csv": "b12d2c08498ec503ea9d1bcebe425578b846049027e0bf1fca4ed735a9be1ba1",
+    "assignments.csv": ""
+  },
+  "inputs": [
+    {
+      "source": "day21-g00-landmark-images.xml",
+      "sha256": "e73861db8a729b4f70b9a862181dbc9dc3ecf7eed07d906f9a99f57b3a493810",
+      "kind": "images",
+      "task_id": 8,
+      "job_id": null,
+      "task_name": "day21-g00-landmark-images",
+      "frames": [
+        0,
+        1
+      ]
+    },
+    {
+      "source": "day21-g00-state-fx01.xml",
+      "sha256": "223d64e1a272ed3b0b5390124b5323ce4a2c368ca0fd8e3f0071456220806303",
+      "kind": "video",
+      "task_id": 7,
+      "job_id": null,
+      "task_name": "day21-g00-state-fx01",
+      "frames": [
+        0,
+        119
+      ]
+    }
+  ],
+  "counts": {
+    "states": 120,
+    "events": 1,
+    "unknown": 2,
+    "landmarks": 100,
+    "faces": 2
+  },
+  "issues": [],
+  "blocked": false,
+  "raw_exports_modified": false,
+  "not_exported": {
+    "clips": [],
+    "images": []
+  }
+}

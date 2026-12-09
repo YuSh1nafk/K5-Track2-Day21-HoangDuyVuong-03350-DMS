@@ -1,0 +1,2 @@
+clip_id,driver_id,event,start,end,start_pts_ms,end_pts_ms,duration_s,n_frames,partial_start,partial_end,status,source_export_sha256,guideline_version
+fx01,drv-x,eyes_closed,30,49,1000.000,1666.667,0.666667,20,0,0,confirmed,223d64e1a272ed3b0b5390124b5323ce4a2c368ca0fd8e3f0071456220806303,dms-lab-v1.1

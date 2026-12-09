@@ -1,0 +1,16 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,fx01,all,pass,,"enum hợp lệ, 1 track tài xế, 120 frame",reviewer,2026-12-09,b38c6b0f573b
+A,A2,fx01,all,fail_fixed,EYE_AGGREGATE_MISMATCH-31812ace84,frame 10-12: left=closed/right=open nhưng eye=closed; sửa eye=unknown + asymmetric,reviewer,2026-12-09,b38c6b0f573b
+A,A3,fx01,all,pass,,"đoạn khẩu trang: mouth=occluded, gaze unknown có review_reason=occlusion (C3 hợp lệ)",reviewer,2026-12-09,b38c6b0f573b
+A,A4,fx01,all,pass,,"modality synthetic, không gọi là NIR",reviewer,2026-12-09,b38c6b0f573b
+A,A5,fx01,all,fail_fixed,UNKNOWN_NO_REASON-b96fe935ec,"frame 5-8 gaze=unknown, review_reason=none; reference = road",reviewer,2026-12-09,b38c6b0f573b
+A,A6,fx01,all,fail_fixed,MISSING_POINT_ID-9392011f92;OUTSIDE_REASON-8a4b21f24d,pt27 bị xoá (f20); moitrong outside thiếu visibility_reason=mask (f70),reviewer,2026-12-09,b38c6b0f573b
+A,A7,fx01,all,fail_fixed,INVALID_COORD-e06da4a815,pt20 visible có tọa độ NaN (f20),reviewer,2026-12-09,b38c6b0f573b
+A,A8,fx01,all,pass,,license_id + permission_ref có trong clips.csv,reviewer,2026-12-09,b38c6b0f573b
+B,B1,fx01,all,pass,,event nằm trong 0-119,reviewer,2026-12-09,b38c6b0f573b
+B,B2,fx01,all,fail_fixed,EVENT_DURATION-3ccb9f3413,eyes_closed 30-44 = 15 frame < 16,reviewer,2026-12-09,b38c6b0f573b
+B,B3,fx01,all,fail_fixed,EVENT_STATE_CONFLICT-6c4bf7d0c4,"eye=closed 30-49 → event phải 30-49, false tại 50",reviewer,2026-12-09,b38c6b0f573b
+B,B4,fx01,all,pass,,"không thiếu/thừa event (TP=1, FP=0, FN=0)",reviewer,2026-12-09,b38c6b0f573b
+B,B5,fx01,all,pass,,không chồng event cùng loại,reviewer,2026-12-09,b38c6b0f573b
+B,B6,fx01,all,pass,,"yawn_event unknown trong đoạn khẩu trang, không nối qua unknown",reviewer,2026-12-09,b38c6b0f573b
+B,B7,fx01,all,pass,,events.csv khớp export clean sau sửa,reviewer,2026-12-09,b38c6b0f573b

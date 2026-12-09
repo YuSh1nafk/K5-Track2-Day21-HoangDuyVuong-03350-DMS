@@ -174,7 +174,7 @@ def test_report_html_escapes(tmp_path):
     i = Issue("SCHEMA_ENUM", "error", clip_id="<script>alert(1)</script>", observed="\"><img src=x onerror=alert(1)>",
               review_url="javascript:alert(1)")
     write_html(tmp_path / "r.html", [i], {"by_severity": {}, "by_rule": {}, "units_checked": {}}, "t")
-    h = (tmp_path / "r.html").read_text()
+    h = (tmp_path / "r.html").read_text(encoding="utf-8")
     assert "<script>alert" not in h and "<img src" not in h and 'href="javascript' not in h
 
 

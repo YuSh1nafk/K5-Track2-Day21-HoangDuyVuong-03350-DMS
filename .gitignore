@@ -19,6 +19,7 @@ demo/backups/
 demo/manifests/assignments.csv
 instructor_private/
 *.task
+.claude
 
 # group package and working folders: never commit (group repos are public; LaPa licence forbids redistribution).
 # Only submission/ (text labels and reports, no media) is committed.

@@ -2,6 +2,17 @@
 
 Machine: macOS 26 (Darwin 25.5, Apple Silicon). CVAT Community 2.75.1 (Docker, localhost:8080). No GPU.
 
+## Lượt làm bài trên Windows ngày 09/12/2026
+
+| Phần kiểm | Kết quả |
+|---|---|
+| Preflight offline | Windows 11, Python 3.11.0, FFmpeg 9.1: 15 kiểm tra, 0 FAIL, 1 WARN (chưa có gói nhóm). |
+| Test tự động | 84 passed, 1 skipped (live). Trước khi sửa: `test_report_html_escapes` lỗi `UnicodeDecodeError` do `read_text()` dùng codepage cp1258 của Windows; đã thêm `encoding="utf-8"`. |
+| Diễn tập offline | PASS: flag 4 → 2, Rework (batch) → Release. Chỉ là fixture tổng hợp, không phải live. |
+| Fixture `fixtures/public` | corrupt: 8 flag, trùng 8/8 issue_id trong `expected.json`; clean: 0 flag. QC trước Rework (batch), sau Release. Kết quả ở `submission/practice_fixtures/`. |
+
+CVAT/Docker không chạy và chưa có gói nhóm, nên chưa chạy `preflight --cvat on`, `rehearse --mode live` hay gán nhãn thật.
+
 ## Kiểm lại sau khi sửa xác thực và rubric ngày 06/12/2026
 
 | Phần kiểm | Kết quả |

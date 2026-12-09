@@ -1,0 +1,252 @@
+{
+  "reference": "work/fx_after",
+  "prediction": "work/fx_before",
+  "intersect": true,
+  "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
+  "states": {
+    "fields": {
+      "eye_left": {
+        "n": 110,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.9727272727272728,
+        "macro_f1": 0.9617124956491473,
+        "per_class_f1": {
+          "closed": 0.9411764705882353,
+          "open": 0.9822485207100593
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "open": 0.9651162790697675
+        },
+        "cohen_kappa": 0.9235048678720447,
+        "confusion": {
+          "closed->closed": 24,
+          "open->closed": 3,
+          "open->open": 83
+        }
+      },
+      "eye_right": {
+        "n": 110,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "open": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "open": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 24,
+          "open->open": 86
+        }
+      },
+      "eye": {
+        "n": 110,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.9727272727272728,
+        "macro_f1": 0.9617124956491473,
+        "per_class_f1": {
+          "closed": 0.9411764705882353,
+          "open": 0.9822485207100593
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "open": 0.9651162790697675
+        },
+        "cohen_kappa": 0.9235048678720447,
+        "confusion": {
+          "closed->closed": 24,
+          "open->closed": 3,
+          "open->open": 83
+        }
+      },
+      "mouth": {
+        "n": 110,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "occluded": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "occluded": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 85,
+          "occluded->occluded": 25
+        }
+      },
+      "head": {
+        "n": 110,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "front": 1.0
+        },
+        "per_class_recall": {
+          "front": 1.0
+        },
+        "cohen_kappa": null,
+        "confusion": {
+          "front->front": 110
+        }
+      },
+      "gaze": {
+        "n": 110,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.9181818181818182,
+        "macro_f1": 0.957345971563981,
+        "per_class_f1": {
+          "road": 0.957345971563981
+        },
+        "per_class_recall": {
+          "road": 0.9181818181818182
+        },
+        "cohen_kappa": 0.0,
+        "confusion": {
+          "road->road": 101,
+          "road->unknown": 9
+        }
+      },
+      "yawn_event": {
+        "n": 85,
+        "excluded_ref_unknown": 25,
+        "unknown_agreement": 25,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "false": 1.0
+        },
+        "per_class_recall": {
+          "false": 1.0
+        },
+        "cohen_kappa": null,
+        "confusion": {
+          "false->false": 85
+        }
+      },
+      "eyes_closed_event": {
+        "n": 110,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.9545454545454546,
+        "macro_f1": 0.915057915057915,
+        "per_class_f1": {
+          "false": 0.972972972972973,
+          "true": 0.8571428571428571
+        },
+        "per_class_recall": {
+          "false": 1.0,
+          "true": 0.75
+        },
+        "cohen_kappa": 0.8307692307692309,
+        "confusion": {
+          "false->false": 90,
+          "true->false": 5,
+          "true->true": 15
+        }
+      },
+      "phone_event": {
+        "n": 110,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "false": 1.0
+        },
+        "per_class_recall": {
+          "false": 1.0
+        },
+        "cohen_kappa": null,
+        "confusion": {
+          "false->false": 110
+        }
+      }
+    },
+    "frames": 110,
+    "frames_any_error": 17,
+    "frame_error_rate": 0.15454545454545454
+  },
+  "events": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "boundary_violations": 1,
+    "event_error_rate": 1.0,
+    "n_units": 1,
+    "pairs": [
+      {
+        "clip_id": "fx01",
+        "event": "eyes_closed",
+        "ref": [
+          30,
+          49
+        ],
+        "pred": [
+          30,
+          44
+        ],
+        "tiou": 0.75,
+        "tiou_frac": "3/4",
+        "start_err": 0,
+        "end_err": 5,
+        "boundary_ok": false
+      }
+    ],
+    "false_positives": [],
+    "false_negatives": [],
+    "excluded": {
+      "ref_pending": 0,
+      "pred_pending": 0
+    },
+    "tiou_threshold": 0.5,
+    "tolerance_frames": 3,
+    "excluded_endpoints": 0
+  },
+  "landmarks": {
+    "faces_ref": 2,
+    "faces_pred_matched": 2,
+    "points_expected": 100,
+    "missing": 1,
+    "status_errors": 0,
+    "evaluable_coords": 79,
+    "within_tolerance": 78,
+    "coord_errors": 1,
+    "point_errors": 2,
+    "point_error_rate": 0.02,
+    "nme": NaN,
+    "nme_n": 79,
+    "status_confusion": {
+      "occluded->occluded": 2,
+      "outside->outside": 20,
+      "visible->missing": 1,
+      "visible->visible": 77
+    },
+    "tolerance_px": {
+      "visible": 5,
+      "occluded": 20
+    },
+    "errors_per_face": {
+      "fx01@20": 2,
+      "fx01@70": 0
+    }
+  }
+}

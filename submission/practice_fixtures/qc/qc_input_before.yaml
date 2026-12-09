@@ -1,0 +1,8 @@
+# Lượt 1 (fixtures/public/corrupt) - số lỗi đã xác nhận sau review, mẫu số riêng từng tầng
+layers:
+  - {name: A_state_frames, sample_n: 120, confirmed_errors: 7}      # eye agg 10-12 (3) + gaze unknown/none 5-8 (4)
+  - {name: A_landmark_points, sample_n: 100, confirmed_errors: 10}  # pt20 NaN, pt27 thiếu, 8 điểm moitrong thiếu reason
+  - {name: B_events, sample_n: 1, confirmed_errors: 1, critical_unresolved: 0}  # eyes_closed 30-44 sai biên
+permission_ok: true
+reference_ok: true
+review_complete: true
